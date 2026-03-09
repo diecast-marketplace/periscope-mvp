@@ -1,11 +1,3 @@
-# Firebase
-.firebase
-firebase.json
-
-# Misc
-.DS_Store
+node_modules/
+dist/
 .env
-.env*.local
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
